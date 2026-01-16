@@ -18,10 +18,10 @@ public class IVA {
         Double precio3 = Sc.nextDouble();
 
         total = IVA * (precio1 + precio2 + precio3);
-        resultado = total + IVA;
+        resultado = precio1 + precio2 + precio3 + total ;
 
-        System.out.println("el total es: " + total);
-        System.out.println("el iva es: " + resultado);
-
+       System.out.println("el iva es: " + resultado);
+        System.out.println("el resltado es: " + total);
+        
     }
 }
